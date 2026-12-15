@@ -1,22 +1,18 @@
 [project]
 name = "indian-equity-research"
 version = "0.1.0"
-description = "Add your description here"
+description = "Automated Indian Equity Research Report Generator"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 dependencies = [
-    "google-genai>=3.9.0",
-    "markdown>=3.11.4",
-    "pandas>=3.1.2",
-    "pydantic>=2.14.4",
-    "streamlit>=1.68.0",
-    "weasyprint>=70.0",
-    "yfinance>=1.8.0",
+    "yfinance",
+    "pydantic",
+    "pandas",
+    "streamlit",
+    "markdown",
+    "weasyprint",
+    "google-genai",
 ]
 
-[project.scripts]
-indian-equity-research = "indian_equity_research:main"
-
-[build-system]
-requires = ["uv_build>=0.13.14,<0.14.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
