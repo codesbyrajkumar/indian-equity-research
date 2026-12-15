@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Python & uv virtual environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+
+# Secrets & API keys (Gemini / Streamlit)
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Generated research outputs
+reports/
+*.pdf
+
+# OS & editor files
+.DS_Store
+Thumbs.db
